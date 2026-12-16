@@ -548,4 +548,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/manav006/leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Database
+|  |
+| ------- |
+| [1174-immediate-food-delivery-ii](https://github.com/manav006/leetcode/tree/master/1174-immediate-food-delivery-ii) |
 <!---LeetCode Topics End-->
