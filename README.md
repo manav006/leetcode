@@ -552,4 +552,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1174-immediate-food-delivery-ii](https://github.com/manav006/leetcode/tree/master/1174-immediate-food-delivery-ii) |
+| [1341-movie-rating](https://github.com/manav006/leetcode/tree/master/1341-movie-rating) |
 <!---LeetCode Topics End-->
