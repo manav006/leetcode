@@ -1,24 +1,26 @@
 class Solution {
 public:
-    void generate(vector<int>& candidates, int target,vector<vector<int>>&v, vector<int>&temp, int i,int sum){
-
+    void rec(vector<int>& candidates , int target ,vector<int>& v , int sum , vector<vector<int>>& ans , int idx){
+        if(sum>target) return;
         if(sum == target){
-            v.push_back(temp);
-            return;
+            ans.push_back(v);
         }
-        if(i==candidates.size() || sum>target){
-            return;
-        }
-        temp.push_back(candidates[i]);
-        generate(candidates,target,v,temp,i,sum+candidates[i]);
-        temp.pop_back();
-        generate(candidates,target,v,temp,i+1,sum);
 
+        for(int i=idx;i<candidates.size();i++){
+
+            v.push_back(candidates[i]);
+            sum+=candidates[i];
+            
+            rec(candidates,target , v , sum,ans ,i);
+            sum-=candidates[i];
+            v.pop_back();
+        }
     }
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        vector<vector<int>>v;
-        vector<int>temp;
-        generate(candidates,target,v,temp,0,0);
-        return v;
+        vector<vector<int>> ans;
+        vector<int>v;
+
+        rec(candidates , target ,v, 0, ans,0);
+        return ans;
     }
 };
