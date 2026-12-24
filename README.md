@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/manav006/leetcode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/manav006/leetcode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/manav006/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/manav006/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/manav006/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/manav006/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/manav006/leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -556,4 +557,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1174-immediate-food-delivery-ii](https://github.com/manav006/leetcode/tree/master/1174-immediate-food-delivery-ii) |
 | [1341-movie-rating](https://github.com/manav006/leetcode/tree/master/1341-movie-rating) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/manav006/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
