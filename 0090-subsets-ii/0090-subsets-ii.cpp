@@ -1,25 +1,26 @@
 class Solution {
 public:
-    void generate(vector<int>&nums, set<vector<int>>& ans, vector<int>&v,int i){
+    void backtrack(vector<int>&nums , vector<int>&v , vector<vector<int>>& ans , int i){
+        
         if(i==nums.size()){
-            ans.insert(v);
+            ans.push_back(v);
             return;
         }
         v.push_back(nums[i]);
-        generate(nums,ans,v,i+1);
+        backtrack(nums , v ,ans ,i+1);
         v.pop_back();
-        generate(nums,ans,v,i+1);
+
+        while(i+1<nums.size() && nums[i]==nums[i+1]){
+            i++;
+        }
+        backtrack(nums , v ,ans ,i+1);
     }
     vector<vector<int>> subsetsWithDup(vector<int>& nums) {
         sort(nums.begin(),nums.end());
-        set<vector<int>>ans;
+        vector<vector<int>>ans;
         vector<int>v;
-        generate(nums,ans,v,0);
-        
-        vector<vector<int>>real;
-        for(vector<int> i:ans){
-            real.push_back(i);
-        }
-        return real;
+        backtrack(nums , v , ans , 0);
+
+        return ans;
     }
 };
