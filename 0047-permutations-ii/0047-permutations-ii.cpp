@@ -1,34 +1,34 @@
 class Solution {
 public:
-    void rec(vector<int>&nums , int &n , vector<int>&v , vector<vector<int>>& ans , vector<bool>&vis){
-        if(v.size()==n){
+    void calc(vector<int>& nums , vector<bool>&vis, vector<vector<int>>&ans , vector<int>&v ){
+        if(v.size()==nums.size()){
             ans.push_back(v);
             return;
         }
 
-        for(int i=0;i<n;i++){
+        
+        for(int i=0;i<nums.size();i++){
+            if(vis[i]){
+                continue;
+            }
 
-        if(vis[i]){
-            continue;
-        }
-
-        if(i > 0 && nums[i] == nums[i-1] && !vis[i-1])
-            continue;
-        v.push_back(nums[i]);
-        vis[i]=true;
-        rec(nums,n,v,ans,vis);
-
-        v.pop_back();
-        vis[i]= false;
+            if(i>0 && nums[i]==nums[i-1] && !vis[i-1]){
+                continue;
+            }
+                vis[i]=true;
+                v.push_back(nums[i]);
+                calc(nums,vis,ans,v);
+                v.pop_back();
+                vis[i]=false;
+            
         }
     }
     vector<vector<int>> permuteUnique(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        vector<int>v;
+        sort(nums.begin(),nums.end());
         vector<vector<int>>ans;
-        vector<bool>vis(nums.size(), false);
-        int n = nums.size();
-        rec(nums , n, v , ans ,vis);
+        vector<int>v;
+        vector<bool>vis(nums.size(),false);
+        calc(nums,vis , ans ,v);
         return ans;
     }
 };
